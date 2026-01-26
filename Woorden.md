@@ -13,7 +13,7 @@ verschillende locaties.
 
 ### Document Header Velden
 
-<div style="width: 100%; overflow-x: auto;">
+
 | Volledig Pad             | Explanation (Engels)         | Uitleg (Nederlands)          |
 | ------------------------ | ---------------------------- | ---------------------------- |
 | cbc:CustomizationID      | Specification identifier     | Specificatie-identificatie   |
@@ -26,7 +26,7 @@ verschillende locaties.
 | cbc:TaxPointDate         | Value added tax point date   | BTW-datum                    |
 | cbc:DocumentCurrencyCode | Invoice currency code        | Valutacode factuur           |
 | cbc:TaxCurrencyCode      | VAT accounting currency code | Valutacode BTW-administratie |
-</div>
+
 
 ### Factuurperiode
 
