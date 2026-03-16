@@ -1,0 +1,1044 @@
+@prefix : <http://mapping.example.com/> .
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix d2rq: <http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#> .
+@prefix dc: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix fnml: <http://semweb.mmlab.be/ns/fnml#> .
+@prefix fno: <https://w3id.org/function/ontology#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix grel: <http://users.ugent.be/~bjdmeest/function/grel.ttl#> .
+@prefix idlab-fn: <http://example.com/idlab/function/> .
+@prefix isothes: <http://purl.org/iso25964/skos-thes#> .
+@prefix overheid: <http://standaarden.overheid.nl/owms/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix ql: <http://semweb.mmlab.be/ns/ql#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rml: <http://semweb.mmlab.be/ns/rml#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix slib: <http://opendata.stelselcatalogus.nl/sharedlib/sharedfunctions.ttl#> .
+@prefix stc-sbb: <http://opendata.stelselcatalogus.nl/def/stelselcatalogus-begrippenkader#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://purl.stelselcatalogus.nl/id/sbb/02e1c413-edb1-4507-bf93-b0f8d2233c01> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/4d06181d-7a99-44f1-b4a7-dd3b26392d7d>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "Tekstveld in een elektronische factuur waarin aanvullende opmerkingen of informatie kunnen worden opgenomen."@nl-nl;
+  rdfs:label "Factuuropmerking"@nl-nl;
+  skos:altLabel "Invoice note"@nl-nl, "factuurnotitie"@nl-nl;
+  skos:broadMatch <https://begrippen.noraonline.nl/wiki/Tekst>;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#Note>;
+  skos:definition "Vrije tekst die aanvullende informatie of toelichting bij een factuur bevat."@nl-nl;
+  skos:exactMatch <https://docs.oasis-open.org/ubl/os-UBL-2.1/mod/summary/reports/UBL-Invoice-2.1.html>;
+  skos:example "Betaling binnen 30 dagen.";
+  skos:hiddenLabel "Note"@nl-nl, "UBL Note"@nl-nl, "invoice comment"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:Note";
+  skos:prefLabel "Factuuropmerking"@nl-nl;
+  skos:relatedMatch <https://begrippen.noraonline.nl/wiki/Opmerking>;
+  skos:scopeNote "In Peppol BIS Billing wordt een factuuropmerking vastgelegd in het UBL element cbc:Note."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/033a6378-3987-4999-a38e-9f12968b8210> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>,
+    <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/b0a58bab-6a06-4e89-b32b-29345fe95ad4>;
+  rdfs:comment "Het inkoopordernummer identificeert de order waarop de factuur betrekking heeft."@nl-nl;
+  rdfs:label "Inkoopordernummer"@nl-nl;
+  skos:altLabel "Order Number"@nl-nl, "Purchase Order Number"@nl-nl;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#OrderIdentifier>;
+  skos:definition "Identificatie van de order waarnaar de factuur verwijst."@nl-nl;
+  skos:example "PO-458721";
+  skos:hiddenLabel "BT-13"@nl-nl, "OrderReference ID"@nl-nl, "cbc:ID"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:ID";
+  skos:prefLabel "Inkoopordernummer"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.1/UBL-2.1.html#OrderReference>;
+  skos:scopeNote "Dit nummer wordt door de koper toegekend aan een order en wordt gebruikt om de factuur te koppelen aan de oorspronkelijke bestelling."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/0470518d-3752-412f-b4b5-d8d759ee918c> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/14f5e69e-b787-40e8-9ea7-ef9cc64cb8b7>,
+    <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>, <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>,
+    <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/6a79b315-5607-4e99-bb81-6825b5fee7b9>;
+  rdfs:comment "Het artikel beschrijft het product of de dienst die op de factuurregel wordt gefactureerd."@nl-nl;
+  rdfs:label "Artikel"@nl-nl;
+  skos:altLabel "Product of dienst waarop een factuurregel betrekking heeft."@nl-nl;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#Item>;
+  skos:definition "Product of dienst waarop een factuurregel betrekking heeft."@nl-nl;
+  skos:example "Adviesdienst IT";
+  skos:hiddenLabel "BT-153"@nl-nl, "cac:Item"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cac:Item";
+  skos:prefLabel "Artikel"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#Item>;
+  skos:scopeNote "Binnen een factuurregel bevat het artikel informatie over het geleverde product of de geleverde dienst, zoals de naam of beschrijving."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/06229b17-ddf7-4824-9de8-9e430b6f0654> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/4d06181d-7a99-44f1-b4a7-dd3b26392d7d>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>,
+    <http://purl.stelselcatalogus.nl/id/sbb/e19aaab0-e2ce-4e18-9051-c69a68879926>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "Codeveld in een elektronische factuur waarmee wordt aangegeven in welke valuta de BTW-bedragen administratief worden verantwoord."@nl-nl;
+  rdfs:label "BTW-administratievalutacode"@nl-nl;
+  skos:altLabel "VAT accounting currency code"@nl-nl, "belastingvalutacode"@nl-nl;
+  skos:broadMatch <https://begrippen.noraonline.nl/wiki/Code>;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#taxCurrency>;
+  skos:definition "Code waarmee wordt aangegeven in welke valuta de BTW-bedragen voor administratieve of fiscale doeleinden worden uitgedrukt."@nl-nl;
+  skos:example "EUR";
+  skos:hiddenLabel "BT-6 VAT accounting currency code"@nl-nl, "TaxCurrencyCode"@nl-nl,
+    "UBL TaxCurrencyCode"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:TaxCurrencyCode";
+  skos:prefLabel "BTW-administratievalutacode"@nl-nl;
+  skos:related <http://purl.stelselcatalogus.nl/id/sbb/0f736ba1-5e85-44ee-858d-395da36c530e>;
+  skos:relatedMatch <https://begrippen.noraonline.nl/wiki/Valuta>;
+  skos:scopeNote "In Peppol BIS Billing wordt de BTW-administratievalutacode vastgelegd in het UBL element cbc:TaxCurrencyCode en correspondeert dit met het EN16931 gegeven BT-6."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/083d5d94-3162-4ba5-bac0-33dfd8a87ee0> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/d266a669-15b5-437a-b464-9f3843bfab25>;
+  rdfs:comment "De naam verkoper geeft de officiële naam van de verkoper weer zoals gebruikt in de factuur."@nl-nl;
+  rdfs:label "Naam verkoper"@nl-nl;
+  skos:altLabel "Seller Name"@nl-nl, "Supplier Name"@nl-nl;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#Seller>;
+  skos:definition "Naam van de partij die de factuur uitreikt en de goederen of diensten levert."@nl-nl;
+  skos:example "Leverancier BV";
+  skos:hiddenLabel "BT-27-1"@nl-nl, "cac:PartyName"@nl-nl, "cbc:Name"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:Name";
+  skos:prefLabel "Naam verkoper"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#PartyName>;
+  skos:scopeNote "Dit veld bevat de naam van de organisatie of persoon die de factuur uitreikt en verantwoordelijk is voor de levering van goederen of diensten."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/0b91b54e-a64a-4e1f-bb36-22ef913c96c3> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/4d06181d-7a99-44f1-b4a7-dd3b26392d7d>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "Technisch identificatieveld in een Peppol bericht waarmee wordt aangegeven in welk bedrijfsproces of Peppol profiel het document wordt uitgewisseld."@nl-nl;
+  rdfs:label "Bedrijfsprocesidentificatie"@nl-nl;
+  skos:altLabel "Peppol profielidentificatie"@nl-nl, "ProfileID"@nl-nl;
+  skos:broadMatch <https://begrippen.noraonline.nl/wiki/Bedrijfsproces>;
+  skos:definition "Identificatie van het bedrijfsproces of het uitwisselingsprofiel waarbinnen een elektronisch document wordt gebruikt."@nl-nl;
+  skos:exactMatch <http://data.europa.eu/a4g/ontology#BusinessProcess>;
+  skos:example "urn:fdc:peppol.eu:2017:poacc:billing:01:1.0";
+  skos:hiddenLabel "BIS profiel"@nl-nl, "Peppol ProfileID"@nl-nl, "ProfileID"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:ProfileID";
+  skos:prefLabel "Bedrijfsprocesidentificatie"@nl-nl;
+  skos:related <http://purl.stelselcatalogus.nl/id/sbb/e3bd0286-6e09-43ec-94c7-cc8ceb6b037e>;
+  skos:relatedMatch <https://docs.peppol.eu/poacc/billing/3.0/syntax/ubl-invoice/>;
+  skos:scopeNote "In Peppol BIS Billing wordt met de bedrijfsprocesidentificatie aangegeven binnen welk Peppol uitwisselingsprofiel het document wordt gebruikt."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/4d06181d-7a99-44f1-b4a7-dd3b26392d7d>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>,
+    <http://purl.stelselcatalogus.nl/id/sbb/e19aaab0-e2ce-4e18-9051-c69a68879926>;
+  rdfs:comment "Hoofdbegrip binnen het Peppol BIS Billing 3.0 bericht waarmee een elektronische factuur wordt uitgewisseld tussen leverancier en afnemer."@nl-nl;
+  rdfs:label "Factuur"@nl-nl;
+  skos:altLabel "Invoice"@nl-nl, "e-factuur"@nl-nl;
+  skos:broadMatch <https://begrippen.noraonline.nl/basisbegrippen/nl/page/Informatieobject>;
+  skos:definition "Elektronisch gestructureerd document waarmee een leverancier betaling verzoekt voor geleverde goederen of diensten."@nl-nl;
+  skos:exactMatch <http://data.europa.eu/a4g/ontology#Invoice>;
+  skos:example "Een leverancier stuurt via het Peppol netwerk een elektronische factuur naar een overheidsorganisatie voor geleverde kantoorartikelen.";
+  skos:hiddenLabel "BIS Billing Invoice"@nl-nl, "Peppol Invoice"@nl-nl, "UBL Invoice"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:narrower <http://purl.stelselcatalogus.nl/id/sbb/6a79b315-5607-4e99-bb81-6825b5fee7b9>,
+    <http://purl.stelselcatalogus.nl/id/sbb/7a731b46-f2c1-4b1a-8647-2af4e92c641b>;
+  skos:notation "doc:Invoice";
+  skos:prefLabel "Factuur"@nl-nl;
+  skos:relatedMatch <https://begrippen.noraonline.nl/wiki/Factuur>;
+  skos:scopeNote "In Peppol BIS Billing 3.0 wordt een factuur uitgewisseld als een UBL Invoice document conform de Europese norm EN16931."@nl-nl;
+  skos:topConceptOf <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d> .
+
+<http://purl.stelselcatalogus.nl/id/sbb/0e661a97-e1f2-4e53-989a-de66a898a78c> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/d266a669-15b5-437a-b464-9f3843bfab25>;
+  rdfs:comment "Het elektronisch adres van de verkoper wordt gebruikt om de verkoper te identificeren binnen een elektronisch berichtenstelsel zoals Peppol."@nl-nl;
+  rdfs:label "Elektronisch adres verkoper"@nl-nl;
+  skos:altLabel "Endpoint Identifier"@nl-nl, "Supplier Electronic Address"@nl-nl;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#EndpointID>;
+  skos:definition "Elektronische identificatie van de verkoper die wordt gebruikt voor elektronische uitwisseling van berichten."@nl-nl;
+  skos:example "0190:123456789";
+  skos:hiddenLabel "EndpointID"@nl-nl, "cbc:EndpointID"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:EndpointID";
+  skos:prefLabel "Elektronisch adres verkoper"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#EndpointID>;
+  skos:scopeNote "In het Peppol-netwerk wordt het elektronisch adres gebruikt om de verkoper te identificeren en berichten correct te routeren tussen partijen."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/0f736ba1-5e85-44ee-858d-395da36c530e> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/4d06181d-7a99-44f1-b4a7-dd3b26392d7d>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>,
+    <http://purl.stelselcatalogus.nl/id/sbb/e19aaab0-e2ce-4e18-9051-c69a68879926>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "Codeveld in een elektronische factuur waarmee wordt aangegeven in welke valuta de bedragen in de factuur zijn uitgedrukt."@nl-nl;
+  rdfs:label "Factuurvalutacode"@nl-nl;
+  skos:altLabel "Invoice currency code"@nl-nl, "factuurvaluta"@nl-nl;
+  skos:broadMatch <https://begrippen.noraonline.nl/wiki/Code>;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#invoiceCurrency>;
+  skos:definition "Code waarmee wordt aangegeven in welke valuta de bedragen in een factuur zijn uitgedrukt."@nl-nl;
+  skos:example "EUR";
+  skos:hiddenLabel "BT-5 Invoice currency code"@nl-nl, "DocumentCurrencyCode"@nl-nl,
+    "UBL DocumentCurrencyCode"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:DocumentCurrencyCode";
+  skos:prefLabel "Factuurvalutacode"@nl-nl;
+  skos:relatedMatch <https://begrippen.noraonline.nl/wiki/Valuta>;
+  skos:scopeNote "In Peppol BIS Billing wordt de factuurvalutacode vastgelegd in het UBL element cbc:DocumentCurrencyCode en correspondeert dit met het EN16931 gegeven BT-5."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/14f5e69e-b787-40e8-9ea7-ef9cc64cb8b7> a foaf:Document;
+  stc-sbb:mainTitle "eProcurement Ontology (ePO)"@nl-nl;
+  dc:title "eProcurement Ontology (ePO)"@nl-nl;
+  rdfs:comment "EU-ontologie voor semantische interoperabiliteit in publieke inkoop en eProcurement."@nl-nl;
+  foaf:page <http://data.europa.eu/a4g/ontology> .
+
+<http://purl.stelselcatalogus.nl/id/sbb/17ce18f4-37aa-48f3-a85d-811bac75d887> a foaf:Document;
+  stc-sbb:mainTitle "NORA Gegevensuitwisseling"@nl-nl;
+  dc:title "NORA Gegevensuitwisseling"@nl-nl;
+  rdfs:comment "Nuttig als overheidscontext voor gegevensuitwisseling en interoperabiliteit."@nl-nl;
+  foaf:page <https://www.noraonline.nl/wiki/Domeinarchitectuur_Gegevensuitwisseling> .
+
+<http://purl.stelselcatalogus.nl/id/sbb/1d627089-308b-4045-b051-922a959ad0f2> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/4d06181d-7a99-44f1-b4a7-dd3b26392d7d>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>,
+    <http://purl.stelselcatalogus.nl/id/sbb/e19aaab0-e2ce-4e18-9051-c69a68879926>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "Identificatienummer van een factuur zoals vastgelegd in het UBL Invoice document en gebruikt in Peppol BIS Billing."@nl-nl;
+  rdfs:label "Factuurnummer"@nl-nl;
+  skos:altLabel "Invoice number"@nl-nl, "factuur-ID"@nl-nl;
+  skos:broadMatch <https://begrippen.noraonline.nl/wiki/Identificatie>;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#InvoiceIdentifier>;
+  skos:definition "Unieke identificatie die door de leverancier aan een factuur wordt toegekend om deze te onderscheiden van andere facturen."@nl-nl;
+  skos:exactMatch <https://docs.oasis-open.org/ubl/os-UBL-2.1/mod/summary/reports/UBL-Invoice-2.1.html>;
+  skos:example "INV-2024-00125";
+  skos:hiddenLabel "BT-1 Invoice number"@nl-nl, "Invoice ID"@nl-nl, "UBL Invoice ID"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:prefLabel "Factuurnummer"@nl-nl;
+  skos:relatedMatch <https://begrippen.noraonline.nl/wiki/Factuurnummer>;
+  skos:scopeNote "Het factuurnummer wordt door de leverancier toegekend en moet uniek zijn binnen de administratie van de leverancier."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/2025e187-3517-450d-9ab9-7db1f9076fd7> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/14f5e69e-b787-40e8-9ea7-ef9cc64cb8b7>,
+    <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>, <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>,
+    <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/6a79b315-5607-4e99-bb81-6825b5fee7b9>;
+  rdfs:comment "Het factuurregelnummer identificeert een specifieke regel binnen een factuur."@nl-nl;
+  rdfs:label "Factuurregelnummer"@nl-nl;
+  skos:altLabel "Invoice Line Identifier"@nl-nl;
+  skos:definition "Unieke identificatie van een factuurregel binnen de factuur."@nl-nl;
+  skos:example "1";
+  skos:hiddenLabel "BT-126"@nl-nl, "cbc:ID"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:ID";
+  skos:prefLabel "Factuurregelnummer"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#InvoiceLine>;
+  skos:scopeNote "Het factuurregelnummer wordt gebruikt om afzonderlijke regels van een factuur te onderscheiden en te refereren."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb> a foaf:Document;
+  stc-sbb:mainTitle "OASIS UBL 2.4"@nl-nl;
+  dc:title "OASIS UBL 2.4"@nl-nl;
+  rdfs:comment "Actuele UBL-documentatie met samenvattende rapportages en algemene documentbeschrijvingen."@nl-nl;
+  foaf:page <https://docs.oasis-open.org/ubl/UBL-2.4.html> .
+
+<http://purl.stelselcatalogus.nl/id/sbb/29696290-5d85-4273-876e-e77dd16a897f> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/6a79b315-5607-4e99-bb81-6825b5fee7b9>;
+  rdfs:comment "De gefactureerde hoeveelheid geeft het aantal eenheden weer dat op de factuurregel wordt gefactureerd."@nl-nl;
+  rdfs:label "Gefactureerde hoeveelheid"@nl-nl;
+  skos:altLabel "Invoiced Quantity"@nl-nl;
+  skos:definition "Aantal eenheden van het product of de dienst dat op de factuurregel wordt gefactureerd."@nl-nl;
+  skos:example "10";
+  skos:hiddenLabel "BT-129"@nl-nl, "cbc:InvoicedQuantity"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:InvoicedQuantity";
+  skos:prefLabel "Gefactureerde hoeveelheid"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#InvoicedQuantity>;
+  skos:scopeNote "De gefactureerde hoeveelheid wordt gebruikt in combinatie met de prijs per eenheid om het regelbedrag van de factuurregel te bepalen."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/2f3e0378-5c4e-4f1f-89c4-3e4f273cf3f1> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/c143af55-fd02-47cf-a385-5b402659f7db>;
+  rdfs:comment "Het koperidentificatienummer identificeert de koper binnen een identificatiesysteem."@nl-nl;
+  rdfs:label "Koperidentificatienummer"@nl-nl;
+  skos:altLabel "Buyer Identifier"@nl-nl, "Customer Identifier"@nl-nl;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#Identifier>;
+  skos:definition "Identificatie van de koper die wordt gebruikt om de partij uniek te identificeren."@nl-nl;
+  skos:example "0106:12345678";
+  skos:hiddenLabel "Buyer Identifier"@nl-nl, "Customer Identifier"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cac:PartyIdentification", "cbc:ID";
+  skos:prefLabel "Koperidentificatienummer"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#PartyIdentification>;
+  skos:scopeNote "Dit nummer wordt gebruikt om de koper uniek te identificeren, bijvoorbeeld via een bedrijfsregistratie of een identificatieschema dat binnen Peppol wordt gebruikt."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/309bfb96-380f-4be5-85a3-32f8a46e6b73> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/7a731b46-f2c1-4b1a-8647-2af4e92c641b>;
+  rdfs:comment "Het betalingskenmerk is een referentie die bij de betaling van de factuur wordt gebruikt om de betaling aan de juiste factuur te koppelen."@nl-nl;
+  rdfs:label "Betalingskenmerk"@nl-nl;
+  skos:altLabel "Identificatie die bij betaling van de factuur moet worden vermeld."@nl-nl;
+  skos:definition "Identificatie die bij betaling van de factuur moet worden vermeld."@nl-nl;
+  skos:example "RF18539007547034";
+  skos:hiddenLabel "BT-83"@nl-nl, "cbc:PaymentID"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:PaymentID";
+  skos:prefLabel "Betalingskenmerk"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#PaymentID>;
+  skos:scopeNote "Het betalingskenmerk wordt door de betaler gebruikt bij het uitvoeren van de betaling, zodat de ontvanger de betaling kan identificeren en verwerken."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/3283bcb0-e160-4490-964d-e20fc72cb86b> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/6a79b315-5607-4e99-bb81-6825b5fee7b9>;
+  rdfs:comment "Een korting of toeslag op regelniveau wordt toegepast op een specifieke factuurregel en beïnvloedt het netto regelbedrag."@nl-nl;
+  rdfs:label "Korting of toeslag op regelniveau"@nl-nl;
+  skos:altLabel "Line allowance or charge"@nl-nl;
+  skos:definition "Korting of toeslag die wordt toegepast op een specifieke factuurregel."@nl-nl;
+  skos:example "10% korting op factuurregel";
+  skos:hiddenLabel "BT-136"@nl-nl, "BT-141"@nl-nl, "cac:AllowanceCharge"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cac:AllowanceCharge";
+  skos:prefLabel "Korting of toeslag op regelniveau"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#AllowanceCharge>;
+  skos:scopeNote "Kortingen of toeslagen op regelniveau worden toegepast op het bedrag van een individuele factuurregel voordat het netto regelbedrag wordt berekend."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/3547b6ae-565a-4c9b-8479-ae1b3ef35fdb> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "Leveringsinformatie beschrijft de gegevens over de levering van de goederen of diensten waarop de factuur betrekking heeft."@nl-nl;
+  rdfs:label "Leveringsinformatie"@nl-nl;
+  skos:altLabel "Delivery Information"@nl-nl;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#Delivery>;
+  skos:definition "Informatie over de levering van de goederen of diensten waarop de factuur betrekking heeft."@nl-nl;
+  skos:example "Levering op 12 maart 2026 bij Logius";
+  skos:hiddenLabel "BT-70"@nl-nl, "cac:Delivery"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cac:Delivery";
+  skos:prefLabel "Leveringsinformatie"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#Delivery>;
+  skos:scopeNote "Deze informatie kan bijvoorbeeld de leverdatum, leverlocatie of andere gegevens bevatten die betrekking hebben op de levering."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/362d2ebc-7433-4d80-8898-856c828b5738> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/c143af55-fd02-47cf-a385-5b402659f7db>;
+  rdfs:comment "Het elektronisch adres van de koper wordt gebruikt om de koper te identificeren binnen een elektronisch berichtenstelsel zoals Peppol."@nl-nl;
+  rdfs:label "Elektronisch adres koper"@nl-nl;
+  skos:altLabel "Buyer Electronic Address"@nl-nl, "Endpoint Identifier"@nl-nl;
+  skos:definition "Elektronische identificatie van de koper die wordt gebruikt voor elektronische uitwisseling van berichten."@nl-nl;
+  skos:example "0190:123456789";
+  skos:hiddenLabel "Buyer Electronic Address"@nl-nl, "Endpoint Identifier"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:EndpointID";
+  skos:prefLabel "Elektronisch adres koper"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#EndpointID>;
+  skos:scopeNote "Binnen het Peppol-netwerk wordt het elektronisch adres gebruikt om berichten correct te routeren tussen organisaties."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/390779a7-0511-4b6e-b903-e2c6fc3fe193> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "De betalingsontvanger is de partij die de betaling voor de factuur ontvangt."@nl-nl;
+  rdfs:label "Betalingsontvanger"@nl-nl;
+  skos:altLabel "Payee"@nl-nl;
+  skos:definition "Partij die de betaling van de factuur ontvangt."@nl-nl;
+  skos:example "Financiële Administratie Leverancier BV";
+  skos:hiddenLabel "BT-59"@nl-nl, "cac:PayeeParty"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cac:PayeeParty";
+  skos:prefLabel "Betalingsontvanger"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#PayeeParty>;
+  skos:scopeNote "De betalingsontvanger kan verschillen van de verkoper, bijvoorbeeld wanneer een andere organisatie verantwoordelijk is voor het ontvangen van betalingen."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/394fb332-c6a1-4a34-b3b2-4ef8c14a70f9> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/6a79b315-5607-4e99-bb81-6825b5fee7b9>;
+  rdfs:comment "Het netto regelbedrag is het bedrag van een factuurregel exclusief btw."@nl-nl;
+  rdfs:label "Netto regelbedrag"@nl-nl;
+  skos:altLabel "Invoice line net amount"@nl-nl;
+  skos:definition "Bedrag van de factuurregel exclusief btw, berekend op basis van de gefactureerde hoeveelheid en de prijs per eenheid, inclusief eventuele kortingen of toeslagen op regelniveau."@nl-nl;
+  skos:example "€100,00";
+  skos:hiddenLabel "BT-131"@nl-nl, "cbc:LineExtensionAmount"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:LineExtensionAmount";
+  skos:prefLabel "Netto regelbedrag"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#LineExtensionAmount>;
+  skos:scopeNote "Het netto regelbedrag is het bedrag van een factuurregel exclusief btw."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/3e4091ef-ed3b-47fc-8635-c2ff5121dc81> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/4d06181d-7a99-44f1-b4a7-dd3b26392d7d>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>,
+    <http://purl.stelselcatalogus.nl/id/sbb/e19aaab0-e2ce-4e18-9051-c69a68879926>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "Gegeven in een elektronische factuur waarmee wordt aangegeven over welke periode goederen of diensten zijn geleverd."@nl-nl;
+  rdfs:label "Factuurperiode"@nl-nl;
+  skos:altLabel "Invoice period"@nl-nl, "factureringsperiode"@nl-nl;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#InvoicePeriod>;
+  skos:definition "Periode waarop de geleverde goederen of diensten waarop de factuur betrekking heeft zijn geleverd."@nl-nl;
+  skos:example "01-03-2026 tot 31-03-2026";
+  skos:hiddenLabel "InvoicePeriod"@nl-nl, "UBL InvoicePeriod"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:narrower <http://purl.stelselcatalogus.nl/id/sbb/617e5807-7db6-4644-9fa8-9ef6f281a7b1>,
+    <http://purl.stelselcatalogus.nl/id/sbb/ff31fc2a-d805-4327-a16e-c88f34852017>;
+  skos:notation "cac:InvoicePeriod";
+  skos:prefLabel "Factuurperiode"@nl-nl;
+  skos:related <http://purl.stelselcatalogus.nl/id/sbb/d89369db-e529-4bfb-a5d6-92f15706eaa1>;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.1/UBL-2.1.html#InvoicePeriod>;
+  skos:scopeNote "In Peppol BIS Billing wordt de factuurperiode vastgelegd in het UBL element cac:InvoicePeriod en kan deze bestaan uit een begin- en einddatum."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/4007e6c2-97fe-4f8e-9ab2-f6047f378180> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/4d06181d-7a99-44f1-b4a7-dd3b26392d7d>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "De contractreferentie geeft aan naar welk contract de factuur verwijst."@nl-nl;
+  rdfs:label "Contractreferentie"@nl-nl;
+  skos:altLabel "Contract Reference"@nl-nl;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#Contract>;
+  skos:definition "Referentie naar een contract waarop de factuur betrekking heeft."@nl-nl;
+  skos:example "CON-2023-4581";
+  skos:hiddenLabel "BT-12"@nl-nl, "cac:ContractDocumentReference"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cac:ContractDocumentReference";
+  skos:prefLabel "Contractreferentie"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.1/UBL-2.1.html#ContractDocumentReference>;
+  skos:scopeNote "Dit begrip wordt gebruikt wanneer een factuur betrekking heeft op een overeenkomst of contract tussen koper en verkoper."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/415e3585-5734-486c-b88a-ad15aff7b8c6> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/7a731b46-f2c1-4b1a-8647-2af4e92c641b>;
+  rdfs:comment "De betaalmiddelcode geeft aan via welke methode de betaling van de factuur moet plaatsvinden."@nl-nl;
+  rdfs:label "Betaalmiddelcode"@nl-nl;
+  skos:altLabel "Payment Means Code"@nl-nl;
+  skos:definition "Code die de wijze aangeeft waarop de factuur moet worden betaald."@nl-nl;
+  skos:example "30";
+  skos:hiddenLabel "BT-81"@nl-nl, "cbc:PaymentMeansCode"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:PaymentMeansCode";
+  skos:prefLabel "Betaalmiddelcode"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#PaymentMeansCode>;
+  skos:scopeNote "De waarde van deze code wordt gekozen uit een gestandaardiseerde lijst van betaalmethoden, zoals bankoverschrijving of automatische incasso."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/45e7741a-4871-40b7-bcd2-1261f751e5fb> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/7a731b46-f2c1-4b1a-8647-2af4e92c641b>;
+  rdfs:comment "De betaalrekening is de bankrekening waarop de betaling van de factuur moet worden ontvangen."@nl-nl;
+  rdfs:label "Betaalrekening"@nl-nl;
+  skos:altLabel "Payee Account"@nl-nl, "Payment Account"@nl-nl;
+  skos:definition "Rekening waarop de betaling van de factuur moet worden overgemaakt."@nl-nl;
+  skos:example "NL91ABNA0417164300";
+  skos:hiddenLabel "BT-84"@nl-nl, "cac:PayeeFinancialAccount"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cac:PayeeFinancialAccount";
+  skos:prefLabel "Betaalrekening"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#PayeeFinancialAccount>;
+  skos:scopeNote "De betaalrekening is de bankrekening waarop de betaling van de factuur moet worden ontvangen."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/49565c75-cdaf-48c5-a523-a55ded80a764> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/4d06181d-7a99-44f1-b4a7-dd3b26392d7d>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "De voorafgaande factuurreferentie geeft aan naar welke eerdere factuur de huidige factuur verwijst."@nl-nl;
+  rdfs:label "Voorafgaande factuurreferentie"@nl-nl;
+  skos:altLabel "Billing Reference"@nl-nl, "Preceding Invoice Reference"@nl-nl;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#InvoiceReference>;
+  skos:definition "Referentie naar een eerder uitgereikte factuur waarop de huidige factuur betrekking heeft."@nl-nl;
+  skos:example "INV-2024-4587";
+  skos:hiddenLabel "BT-25"@nl-nl, "cac:BillingReference"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cac:BillingReference";
+  skos:prefLabel "Voorafgaande factuurreferentie"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.1/UBL-2.1.html#BillingReference>;
+  skos:scopeNote "Dit begrip wordt gebruikt wanneer een factuur een relatie heeft met een eerder uitgereikte factuur, bijvoorbeeld bij een correctie of creditnota."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/4d06181d-7a99-44f1-b4a7-dd3b26392d7d> a foaf:Document;
+  stc-sbb:mainTitle "OASIS UBL 2.1"@nl-nl;
+  dc:title "OASIS UBL 2.1"@nl-nl;
+  rdfs:comment "Peppol Billing 3.0 gebruikt UBL Invoice 2.1 als onderliggende syntaxis."@nl-nl;
+  foaf:page <https://docs.oasis-open.org/ubl/UBL-2.1.html> .
+
+<http://purl.stelselcatalogus.nl/id/sbb/4e475cb9-4059-4864-a845-f38fd2d306e7> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/e2203f86-a997-4b3e-b482-c2a24cc15821>;
+  rdfs:comment "Het totaalbedrag inclusief btw geeft het totale bedrag van de factuur weer nadat btw is toegevoegd."@nl-nl;
+  rdfs:label "Totaalbedrag inclusief btw"@nl-nl;
+  skos:altLabel "Invoice total amount with VAT"@nl-nl;
+  skos:definition "Totaalbedrag van de factuur inclusief btw."@nl-nl;
+  skos:example "€1.210,00";
+  skos:hiddenLabel "BT-112"@nl-nl, "cbc:TaxInclusiveAmount"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:TaxInclusiveAmount";
+  skos:prefLabel "Totaalbedrag inclusief btw"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#TaxInclusiveAmount>;
+  skos:scopeNote "Dit bedrag bestaat uit het totaalbedrag exclusief btw vermeerderd met het totale btw-bedrag dat op de factuur van toepassing is."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/51c3b712-8b31-4a2b-9e0e-dbd01f638c2e> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "De projectreferentie geeft aan naar welk project de factuur verwijst."@nl-nl;
+  rdfs:label "Projectreferentie"@nl-nl;
+  skos:altLabel "Project Reference"@nl-nl;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#Project>;
+  skos:definition "Referentie naar een project waarop de factuur betrekking heeft."@nl-nl;
+  skos:example "PRJ-20458";
+  skos:hiddenLabel "cac:ProjectReference"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cac:ProjectReference";
+  skos:prefLabel "Projectreferentie"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#ProjectReference>;
+  skos:scopeNote "Dit begrip wordt gebruikt wanneer een factuur betrekking heeft op werkzaamheden of leveringen die zijn uitgevoerd binnen een specifiek project."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/5636f9f5-a813-44f2-8960-2ed3b799a9c2> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/7a731b46-f2c1-4b1a-8647-2af4e92c641b>;
+  rdfs:comment "Het incassomandaat verwijst naar de machtiging waarmee de ontvanger de betaling via automatische incasso mag innen."@nl-nl;
+  rdfs:label "Incassomandaat"@nl-nl;
+  skos:altLabel "Mandate Reference"@nl-nl;
+  skos:definition "Referentie naar het mandaat dat de incasso van de betaling autoriseert."@nl-nl;
+  skos:example "MANDATE-45872";
+  skos:hiddenLabel "BT-89"@nl-nl, "cac:PaymentMandate"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cac:PaymentMandate";
+  skos:prefLabel "Incassomandaat"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#PaymentMandate>;
+  skos:scopeNote "Een incassomandaat wordt gebruikt wanneer de betaling via automatische incasso plaatsvindt. Het bevat een referentie naar de machtiging die door de betaler is afgegeven."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/5777e244-4672-4b9f-8707-506bfdc67e10> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "Betalingsvoorwaarden beschrijven binnen welke termijn en onder welke voorwaarden de betaling van de factuur moet plaatsvinden."@nl-nl;
+  rdfs:label "Betalingsvoorwaarden"@nl-nl;
+  skos:altLabel "Payment Terms"@nl-nl;
+  skos:definition "Voorwaarden die beschrijven wanneer en onder welke condities de factuur moet worden betaald."@nl-nl;
+  skos:example "Betaling binnen 30 dagen na factuurdatum";
+  skos:hiddenLabel "BT-20"@nl-nl, "cac:PaymentTerms"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cac:PaymentTerms";
+  skos:prefLabel "Betalingsvoorwaarden"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#PaymentTerms>;
+  skos:scopeNote "Betalingsvoorwaarden kunnen bijvoorbeeld de betalingstermijn, eventuele kortingen of andere afspraken over de betaling van de factuur bevatten."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/5795b2c5-4014-4c2b-ae37-da4613e1043a> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/4d06181d-7a99-44f1-b4a7-dd3b26392d7d>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>,
+    <http://purl.stelselcatalogus.nl/id/sbb/e19aaab0-e2ce-4e18-9051-c69a68879926>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "Datumveld in een elektronische factuur waarmee wordt aangegeven tot wanneer de afnemer de factuur kan betalen zonder dat sprake is van te late betaling."@nl-nl;
+  rdfs:label "Vervaldatum"@nl-nl;
+  skos:altLabel "Due Date"@nl-nl, "Payment Due Date"@nl-nl;
+  skos:broadMatch <https://begrippen.noraonline.nl/wiki/Datum>;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#paymentDueDate>;
+  skos:definition "Datum waarop het verschuldigde bedrag van een factuur uiterlijk moet zijn betaald."@nl-nl;
+  skos:example "2026-04-08";
+  skos:hiddenLabel "BT-9 Payment due date"@nl-nl, "DueDate"@nl-nl, "UBL DueDate"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:DueDate";
+  skos:prefLabel "Vervaldatum"@nl-nl;
+  skos:related <http://purl.stelselcatalogus.nl/id/sbb/d89369db-e529-4bfb-a5d6-92f15706eaa1>;
+  skos:relatedMatch <https://begrippen.noraonline.nl/wiki/Vervaldatum>;
+  skos:scopeNote "In Peppol BIS Billing wordt de vervaldatum vastgelegd in het UBL element cbc:DueDate en correspondeert dit met het EN16931 gegeven BT-9."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/617e5807-7db6-4644-9fa8-9ef6f281a7b1> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/4d06181d-7a99-44f1-b4a7-dd3b26392d7d>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>,
+    <http://purl.stelselcatalogus.nl/id/sbb/e19aaab0-e2ce-4e18-9051-c69a68879926>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/3e4091ef-ed3b-47fc-8635-c2ff5121dc81>;
+  rdfs:comment "Datumveld in een elektronische factuur waarmee het einde van de factuurperiode wordt vastgelegd."@nl-nl;
+  rdfs:label "Einddatum factuurperiode"@nl-nl;
+  skos:altLabel "End Date Invoice Period"@nl-nl;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#endDate>;
+  skos:definition "Datum waarop de periode eindigt waarop de factuur betrekking heeft."@nl-nl;
+  skos:example "2026-03-31";
+  skos:hiddenLabel "BT-73-2"@nl-nl, "cbc:EndDate"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:EndDate";
+  skos:prefLabel "Einddatum factuurperiode"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.1/UBL-2.1.html#EndDate>;
+  skos:scopeNote "In Peppol BIS Billing wordt de einddatum van de factuurperiode vastgelegd in het UBL element cbc:EndDate binnen het element cac:InvoicePeriod."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/6a79b315-5607-4e99-bb81-6825b5fee7b9> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "Een factuurregel beschrijft een afzonderlijk geleverd product of dienst binnen een factuur."@nl-nl;
+  rdfs:label "Factuurregel"@nl-nl;
+  skos:altLabel "Invoice Line"@nl-nl;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#InvoiceLine>;
+  skos:definition "Onderdeel van een factuur dat de details bevat van een afzonderlijke geleverde goederen- of dienstregel."@nl-nl;
+  skos:example "1 x Adviesdienst – €100,00";
+  skos:hiddenLabel "BT-126"@nl-nl, "cac:InvoiceLine"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "BT-126", "cac:InvoiceLine";
+  skos:prefLabel "Factuurregel"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#InvoiceLine>;
+  skos:scopeNote "Een factuurregel beschrijft een afzonderlijk geleverd product of dienst binnen een factuur."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/7a731b46-f2c1-4b1a-8647-2af4e92c641b> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "Betalingsinformatie beschrijft hoe de betaling van de factuur moet plaatsvinden."@nl-nl;
+  rdfs:label "Betalingsinformatie"@nl-nl;
+  skos:altLabel "Payment Information"@nl-nl, "Payment Means"@nl-nl;
+  skos:definition "Informatie over de wijze waarop de factuur moet worden betaald."@nl-nl;
+  skos:example "Betaling via bankoverschrijving";
+  skos:hiddenLabel "BT-81"@nl-nl, "cac:PaymentMeans"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cac:PaymentMeans";
+  skos:prefLabel "Betalingsinformatie"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#PaymentMeans>;
+  skos:scopeNote "Deze informatie kan bijvoorbeeld de betaalmethode, het rekeningnummer of andere betalingsinstructies bevatten."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/7a7aa0b3-6a48-4405-acbd-d11bd879cdd0> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "Een korting of toeslag op documentniveau wordt toegepast op het totale factuurbedrag en niet op afzonderlijke factuurregels."@nl-nl;
+  rdfs:label "Korting of toeslag op documentniveau"@nl-nl;
+  skos:altLabel "Document level allowance or charge"@nl-nl;
+  skos:definition "Korting of toeslag die van toepassing is op het volledige factuurbedrag."@nl-nl;
+  skos:example "5% korting op het totale factuurbedrag";
+  skos:hiddenLabel "cac:AllowanceCharge"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cac:AllowanceCharge";
+  skos:prefLabel "Korting of toeslag op documentniveau"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#AllowanceCharge>;
+  skos:scopeNote "Dit element wordt gebruikt om een algemene korting of toeslag toe te passen op de gehele factuur, bijvoorbeeld een volumekorting of administratiekosten."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/896d5365-3d3e-468d-a892-1987c17d0c6e> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "Het belastingtotaal geeft het totale belastingbedrag weer dat op de factuur van toepassing is."@nl-nl;
+  rdfs:label "Belastingtotaal"@nl-nl;
+  skos:altLabel "Tax Total"@nl-nl;
+  skos:definition "Totaalbedrag van de belasting dat van toepassing is op de factuur."@nl-nl;
+  skos:example "€210,00 btw";
+  skos:hiddenLabel "BT-110"@nl-nl, "cac:TaxTotal"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cac:TaxTotal";
+  skos:prefLabel "Belastingtotaal"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#TaxTotal>;
+  skos:scopeNote "Het belastingtotaal is de som van alle belastingbedragen die zijn berekend op basis van de belastingcategorieën en -tarieven die op de factuur van toepassing zijn."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7> a foaf:Document;
+  stc-sbb:mainTitle "Peppol BIS Billing 3.0 - syntax ubl:Invoice"@nl-nl;
+  dc:title "Peppol BIS Billing 3.0 - syntax ubl:Invoice"@nl-nl;
+  rdfs:comment "Geeft per gebruikt element de naam, cardinaliteit, beschrijving en voorbeeldwaarde in het Invoice-document."@nl-nl;
+  foaf:page <https://docs.peppol.eu/poacc/billing/3.0/syntax/ubl-invoice/> .
+
+<http://purl.stelselcatalogus.nl/id/sbb/92ab654b-3e23-468a-a37e-95f72f6e273b> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/6a79b315-5607-4e99-bb81-6825b5fee7b9>;
+  rdfs:comment "De prijs geeft het bedrag per eenheid weer van het product of de dienst op de factuurregel."@nl-nl;
+  rdfs:label "Prijs"@nl-nl;
+  skos:altLabel "Item price"@nl-nl, "Price"@nl-nl;
+  skos:definition "Bedrag per eenheid van het product of de dienst op een factuurregel exclusief btw."@nl-nl;
+  skos:example "€100,00 per uur";
+  skos:hiddenLabel "BT-146"@nl-nl, "cac:Price"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "BT-146", "cac:Price";
+  skos:prefLabel "Prijs"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#Price>;
+  skos:scopeNote "De prijs wordt gebruikt in combinatie met de gefactureerde hoeveelheid om het netto regelbedrag te berekenen."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/a3cb27bb-34a8-4832-9ac5-11442db5f0d3> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/4d06181d-7a99-44f1-b4a7-dd3b26392d7d>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "De extra documentreferentie geeft aan naar welk aanvullend document de factuur verwijst."@nl-nl;
+  rdfs:label "Extra documentreferentie"@nl-nl;
+  skos:altLabel "Additional Document Reference"@nl-nl;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#DocumentReference>;
+  skos:definition "Referentie naar een aanvullend document dat gerelateerd is aan de factuur."@nl-nl;
+  skos:example "DOC-45872";
+  skos:hiddenLabel "cac:AdditionalDocumentReference"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cac:AdditionalDocumentReference";
+  skos:prefLabel "Extra documentreferentie"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.1/UBL-2.1.html#AdditionalDocumentReference>;
+  skos:scopeNote "Dit begrip wordt gebruikt om een factuur te koppelen aan aanvullende documenten, zoals specificaties, rapporten of andere relevante bestanden."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/a9958922-4d30-4bd2-8e00-c4b461d848ef> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/4d06181d-7a99-44f1-b4a7-dd3b26392d7d>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/b0a58bab-6a06-4e89-b32b-29345fe95ad4>;
+  rdfs:comment "Het verkoopordernummer identificeert de order van de verkoper waarop de factuur betrekking heeft."@nl-nl;
+  rdfs:label "Verkoopordernummer"@nl-nl;
+  skos:altLabel "Sales Order ID"@nl-nl, "Sales Order Number"@nl-nl;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#OrderIdentifier>;
+  skos:definition "Identificatie van de verkooporder van de verkoper waarop de factuur betrekking heeft."@nl-nl;
+  skos:example "SO-874512";
+  skos:hiddenLabel "SalesOrderID"@nl-nl, "cbc:SalesOrderID"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:SalesOrderID";
+  skos:prefLabel "Verkoopordernummer"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.1/UBL-2.1.html#SalesOrderID>;
+  skos:scopeNote "Dit nummer wordt door de verkoper gebruikt om de factuur te koppelen aan een verkooporder in het eigen systeem."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/adf1a1e3-72a5-43ed-be01-5b4e7e48ad14> a skos:Concept;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/92ab654b-3e23-468a-a37e-95f72f6e273b>;
+  rdfs:comment "De netto prijs geeft het bedrag per eenheid weer exclusief btw en exclusief eventuele kortingen of toeslagen."@nl-nl;
+  rdfs:label "Netto prijs"@nl-nl;
+  skos:altLabel "Item net price"@nl-nl, "Net unit price"@nl-nl;
+  skos:definition "Prijs per eenheid van het product of de dienst exclusief btw en exclusief eventuele kortingen of toeslagen op regelniveau."@nl-nl;
+  skos:example "€100,00 per stuk";
+  skos:hiddenLabel "BT-146"@nl-nl, "cbc:PriceAmount"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:PriceAmount";
+  skos:prefLabel "Netto prijs"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#PriceAmount>;
+  skos:scopeNote "De netto prijs vormt de basis voor het berekenen van het netto regelbedrag door vermenigvuldiging met de gefactureerde hoeveelheid."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/b0a58bab-6a06-4e89-b32b-29345fe95ad4> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>,
+    <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "De orderreferentie geeft aan naar welke order de factuur verwijst."@nl-nl;
+  rdfs:label "Orderreferentie"@nl-nl;
+  skos:altLabel "Order Reference"@nl-nl;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#OrderReference>;
+  skos:definition "Referentie naar een order waarop de factuur betrekking heeft."@nl-nl;
+  skos:example "PO-458721";
+  skos:hiddenLabel "BT-13"@nl-nl, "cac:OrderReference"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cac:OrderReference";
+  skos:prefLabel "Orderreferentie"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.1/UBL-2.1.html#OrderReference>;
+  skos:scopeNote "Dit begrip wordt gebruikt om een factuur te koppelen aan een eerder geplaatste order. Hiermee kan de ontvanger de factuur relateren aan de oorspronkelijke bestelling."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/c143af55-fd02-47cf-a385-5b402659f7db> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "De koper is de partij die de goederen of diensten ontvangt en de factuur betaalt."@nl-nl;
+  rdfs:label "Koper"@nl-nl;
+  skos:altLabel "Buyer"@nl-nl, "Customer"@nl-nl;
+  skos:definition "Partij die goederen of diensten afneemt en verantwoordelijk is voor betaling van de factuur."@nl-nl;
+  skos:exactMatch <http://data.europa.eu/a4g/ontology#Buyer>;
+  skos:example "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties";
+  skos:hiddenLabel "BT-44"@nl-nl, "cac:AccountingCustomerParty"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cac:AccountingCustomerParty";
+  skos:prefLabel "Koper"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#AccountingCustomerParty>;
+  skos:scopeNote "De koper is verantwoordelijk voor het ontvangen van de factuur en het voldoen van de betaling aan de verkoper."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/c2cb2d09-cf63-4d72-a7d6-2b6d17b46a03> a foaf:Document;
+  stc-sbb:mainTitle "NL-SBB - Standaard voor het beschrijven van begrippen"@nl-nl;
+  dc:title "NL-SBB - Standaard voor het beschrijven van begrippen"@nl-nl;
+  rdfs:comment "Biedt het Nederlandse kader voor voorkeursterm, definitie, uitleg, bronverwijzing en relatiegebruik."@nl-nl;
+  foaf:page <https://docs.geostandaarden.nl/nl-sbb/nl-sbb/> .
+
+<http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0> a foaf:Document;
+  stc-sbb:mainTitle "Peppol BIS Billing 3.0 - specificatie"@nl-nl;
+  dc:title "Peppol BIS Billing 3.0 - specificatie"@nl-nl;
+  rdfs:comment "Beschrijft scope, centrale informatie-elementen, rollen, validatie en code-lijsten voor Peppol Billing 3.0."@nl-nl;
+  foaf:page <https://docs.peppol.eu/poacc/billing/3.0/bis/> .
+
+<http://purl.stelselcatalogus.nl/id/sbb/c8dfc18f-6449-4f95-b299-ac5a256cdea9> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/4d06181d-7a99-44f1-b4a7-dd3b26392d7d>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>,
+    <http://purl.stelselcatalogus.nl/id/sbb/e19aaab0-e2ce-4e18-9051-c69a68879926>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "Referentieveld in een elektronische factuur waarmee de koper de factuur intern kan identificeren of toewijzen."@nl-nl;
+  rdfs:label "Boekingsreferentie koper"@nl-nl;
+  skos:altLabel "Buyer reference"@nl-nl, "kopersreferentie"@nl-nl;
+  skos:broadMatch <https://begrippen.noraonline.nl/wiki/Identificatie>;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#buyerReference>;
+  skos:definition "Referentie die door de koper wordt gebruikt om een factuur intern te identificeren of toe te wijzen, bijvoorbeeld aan een kostenplaats of afdeling."@nl-nl;
+  skos:example "KOSTENPLAATS-ICT-204";
+  skos:hiddenLabel "BT-10 Buyer reference"@nl-nl, "BuyerReference"@nl-nl, "UBL BuyerReference"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:BuyerReference";
+  skos:prefLabel "Boekingsreferentie koper"@nl-nl;
+  skos:related <http://purl.stelselcatalogus.nl/id/sbb/c143af55-fd02-47cf-a385-5b402659f7db>;
+  skos:relatedMatch <https://begrippen.noraonline.nl/wiki/Referentie>;
+  skos:scopeNote "In Peppol BIS Billing wordt de boekingsreferentiekoper vastgelegd in het UBL element cbc:BuyerReference en correspondeert dit met het EN16931 gegeven BT-10."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/ccdf5572-246f-4963-a720-2edbe031695b> a foaf:Document;
+  stc-sbb:mainTitle "NORA Begrippenkader - Basisbegrippen"@nl-nl;
+  dc:title "NORA Begrippenkader - Basisbegrippen"@nl-nl;
+  rdfs:comment "Nuttig voor generieke begrippen zoals partij, document en referentie."@nl-nl;
+  foaf:page <https://begrippen.noraonline.nl/basisbegrippen/nl/> .
+
+<http://purl.stelselcatalogus.nl/id/sbb/cd51db13-3921-4d0b-878d-14763ec3259f> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/4d06181d-7a99-44f1-b4a7-dd3b26392d7d>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>,
+    <http://purl.stelselcatalogus.nl/id/sbb/e19aaab0-e2ce-4e18-9051-c69a68879926>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "Datumveld in een elektronische factuur waarmee wordt aangegeven op welke datum de BTW verschuldigd wordt."@nl-nl;
+  rdfs:label "BTW-datum"@nl-nl;
+  skos:altLabel "BTW-heffingsdatum"@nl-nl, "VAT point date"@nl-nl;
+  skos:broadMatch <https://begrippen.noraonline.nl/wiki/Datum>;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#taxPointDate>;
+  skos:definition "Datum waarop de BTW verschuldigd wordt voor de levering van goederen of diensten waarop de factuur betrekking heeft."@nl-nl;
+  skos:example "2026-03-01";
+  skos:hiddenLabel "BT-7 VAT point date"@nl-nl, "TaxPointDate"@nl-nl, "UBL TaxPointDate"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:TaxPointDate";
+  skos:prefLabel "BTW-datum"@nl-nl;
+  skos:related <http://purl.stelselcatalogus.nl/id/sbb/d89369db-e529-4bfb-a5d6-92f15706eaa1>;
+  skos:relatedMatch <https://begrippen.noraonline.nl/wiki/BTW>;
+  skos:scopeNote "In Peppol BIS Billing wordt de BTW-datum vastgelegd in het UBL element cbc:TaxPointDate en correspondeert dit met het EN16931 gegeven BT-7."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/d0d6dafc-e4e6-4538-8972-98d841bf449a> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/e2203f86-a997-4b3e-b482-c2a24cc15821>;
+  rdfs:comment "Het te betalen bedrag geeft aan welk bedrag uiteindelijk nog betaald moet worden voor de factuur."@nl-nl;
+  rdfs:label "Te betalen bedrag"@nl-nl;
+  skos:altLabel "Amount due for payment"@nl-nl, "Payable Amount"@nl-nl;
+  skos:definition "Bedrag dat na verrekening van belastingen, vooruitbetalingen en afrondingen nog betaald moet worden."@nl-nl;
+  skos:example "€1.210,00";
+  skos:hiddenLabel "BT-115"@nl-nl, "cbc:PayableAmount"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:PayableAmount";
+  skos:prefLabel "Te betalen bedrag"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#PayableAmount>;
+  skos:scopeNote "Het te betalen bedrag geeft aan welk bedrag uiteindelijk nog betaald moet worden voor de factuur."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/d266a669-15b5-437a-b464-9f3843bfab25> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "De verkoper is de partij die de goederen of diensten levert en de factuur verstuurt naar de koper."@nl-nl;
+  rdfs:label "Verkoper"@nl-nl;
+  skos:altLabel "Seller"@nl-nl, "Supplier"@nl-nl;
+  skos:definition "Partij die goederen of diensten levert en de factuur uitreikt."@nl-nl;
+  skos:exactMatch <http://data.europa.eu/a4g/ontology#Seller>;
+  skos:example "Leverancier BV";
+  skos:hiddenLabel "BT-27"@nl-nl, "cac:AccountingSupplierParty"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cac:AccountingSupplierParty";
+  skos:prefLabel "Verkoper"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#AccountingSupplierParty>;
+  skos:scopeNote "De verkoper is verantwoordelijk voor het uitreiken van de factuur en ontvangt de betaling voor de geleverde goederen of diensten."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/d35a4862-e81a-4204-92df-0d7c7eedec16> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/e2203f86-a997-4b3e-b482-c2a24cc15821>;
+  rdfs:comment "Het totaalbedrag exclusief btw geeft het totale factuurbedrag weer voordat btw wordt toegevoegd."@nl-nl;
+  rdfs:label "Totaalbedrag exclusief btw"@nl-nl;
+  skos:altLabel "Invoice total amount without VAT"@nl-nl;
+  skos:definition "Totaalbedrag van de factuur exclusief btw."@nl-nl;
+  skos:example "€1000,00";
+  skos:hiddenLabel "BT-109"@nl-nl, "cbc:TaxExclusiveAmount"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:TaxExclusiveAmount";
+  skos:prefLabel "Totaalbedrag exclusief btw"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#TaxExclusiveAmount>;
+  skos:scopeNote "Dit bedrag is de som van alle factuurregels inclusief kortingen en toeslagen, maar exclusief btw."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/d89369db-e529-4bfb-a5d6-92f15706eaa1> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/4d06181d-7a99-44f1-b4a7-dd3b26392d7d>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>,
+    <http://purl.stelselcatalogus.nl/id/sbb/e19aaab0-e2ce-4e18-9051-c69a68879926>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "Datumveld in een elektronische factuur waarmee wordt aangegeven wanneer de factuur door de leverancier is uitgegeven."@nl-nl;
+  rdfs:label "Factuurdatum"@nl-nl;
+  skos:altLabel "Invoice date"@nl-nl, "uitgiftedatum factuur"@nl-nl;
+  skos:broadMatch <https://begrippen.noraonline.nl/wiki/Datum>;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#issueDate>;
+  skos:definition "Datum waarop de factuur door de leverancier is uitgegeven."@nl-nl;
+  skos:exactMatch <https://docs.oasis-open.org/ubl/os-UBL-2.1/mod/summary/reports/UBL-Invoice-2.1.html>;
+  skos:example "2026-03-09";
+  skos:hiddenLabel "BT-2 Invoice issue date"@nl-nl, "IssueDate"@nl-nl, "UBL IssueDate"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:IssueDate";
+  skos:prefLabel "Factuurdatum"@nl-nl;
+  skos:relatedMatch <https://begrippen.noraonline.nl/wiki/Factuurdatum>;
+  skos:scopeNote "In Peppol BIS Billing wordt de factuurdatum vastgelegd in het UBL element cbc:IssueDate en correspondeert dit met het EN16931 gegeven BT-2."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/dfaa7af3-2872-45bb-9e05-896debe31041> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/c143af55-fd02-47cf-a385-5b402659f7db>;
+  rdfs:comment "De naam koper geeft de officiële naam weer van de partij die de factuur ontvangt en betaalt."@nl-nl;
+  rdfs:label "Naam koper"@nl-nl;
+  skos:altLabel "Buyer Name"@nl-nl, "Customer Name"@nl-nl;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#Buyer>;
+  skos:definition "Naam van de partij die goederen of diensten afneemt en verantwoordelijk is voor betaling van de factuur."@nl-nl;
+  skos:example "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties";
+  skos:hiddenLabel "BT-44-1"@nl-nl, "cac:PartyName"@nl-nl, "cbc:Name"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:Name";
+  skos:prefLabel "Naam koper"@nl-nl;
+  skos:relatedMatch <http://data.europa.eu/a4g/ontology#Buyer>;
+  skos:scopeNote "Dit veld bevat de naam van de organisatie of persoon die de goederen of diensten afneemt en verantwoordelijk is voor betaling van de factuur."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/e19aaab0-e2ce-4e18-9051-c69a68879926> a foaf:Document;
+  stc-sbb:mainTitle "EN16931 Electronic Invoicing Standard"@nl-nl;
+  dc:title "EN16931 Electronic Invoicing Standard"@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/e21aef35-b9b3-49a5-b51d-7438fd41c4c4> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0470518d-3752-412f-b4b5-d8d759ee918c>;
+  rdfs:comment "De artikelomschrijving geeft een nadere beschrijving van het product of de dienst op de factuurregel."@nl-nl;
+  rdfs:label "Artikelomschrijving"@nl-nl;
+  skos:altLabel "Item Description"@nl-nl;
+  skos:definition "Beschrijving van het product of de dienst waarop de factuurregel betrekking heeft."@nl-nl;
+  skos:hiddenLabel "BT-154"@nl-nl, "cbc:Description"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:Description";
+  skos:prefLabel "Artikelomschrijving"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#Description>;
+  skos:scopeNote "De artikelomschrijving geeft een nadere beschrijving van het product of de dienst op de factuurregel."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/e2203f86-a997-4b3e-b482-c2a24cc15821> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "Het factuurtotaal geeft een overzicht van de belangrijkste geldbedragen van de factuur, waaronder subtotaal, belastingbedrag en het totaal te betalen bedrag."@nl-nl;
+  rdfs:label "Factuurtotaal"@nl-nl;
+  skos:altLabel "Invoice Monetary Total"@nl-nl;
+  skos:definition "Samenvatting van de totale geldbedragen van de factuur, inclusief belastingen, kortingen en het te betalen bedrag."@nl-nl;
+  skos:example "Totaal te betalen bedrag: €1.210,00";
+  skos:hiddenLabel "Invoice Monetary Total"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cac:LegalMonetaryTotal";
+  skos:prefLabel "Factuurtotaal"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#LegalMonetaryTotal>;
+  skos:scopeNote "Dit element groepeert alle financiële totalen van de factuur, zoals het belastbaar bedrag, het belastingbedrag en het totaal te betalen bedrag."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/e3bd0286-6e09-43ec-94c7-cc8ceb6b037e> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>,
+    <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>, <http://purl.stelselcatalogus.nl/id/sbb/e19aaab0-e2ce-4e18-9051-c69a68879926>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "Technisch identificatieveld in een Peppol factuur waarmee wordt aangegeven aan welke specificatie of implementatieprofiel het document voldoet."@nl-nl;
+  rdfs:label "Specificatie-identificatie"@nl-nl;
+  skos:altLabel "BIS profiel identificatie"@nl-nl, "CustomizationID"@nl-nl;
+  skos:broadMatch <https://begrippen.noraonline.nl/basisbegrippen/nl/page/Identificator>;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#CustomizationID>;
+  skos:definition "Identificatie van de specificatie of het profiel waaraan een elektronisch document voldoet, zoals vastgelegd in Peppol BIS Billing."@nl-nl;
+  skos:example "urn:cen.eu:en16931:2017#compliant#urn:fdc:peppol.eu:2017:poacc:billing:3.0";
+  skos:hiddenLabel "BIS customization identifier"@nl-nl, "CustomizationID"@nl-nl, "Peppol CustomizationID"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:CustomizationID";
+  skos:prefLabel "Specificatie-identificatie"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.1/UBL-2.1.html#CustomizationID>;
+  skos:scopeNote "In Peppol BIS Billing 3.0 bevat dit veld een identifier die aangeeft welke Peppol BIS specificatie wordt gebruikt, bijvoorbeeld het Peppol BIS Billing profiel."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/e7627cf2-ed5a-45c1-a205-325cd7edff73> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0470518d-3752-412f-b4b5-d8d759ee918c>;
+  rdfs:comment "De artikelnaam geeft de naam weer van het product of de dienst dat op de factuurregel wordt gefactureerd."@nl-nl;
+  rdfs:label "Artikelnaam"@nl-nl;
+  skos:altLabel "Item Name"@nl-nl;
+  skos:definition "Naam van het product of de dienst waarop de factuurregel betrekking heeft."@nl-nl;
+  skos:example "Consultancy dienstverlening";
+  skos:hiddenLabel "BT-153"@nl-nl, "cbc:Name"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "BT-153", "cbc:Name";
+  skos:prefLabel "Artikelnaam"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#Item>;
+  skos:scopeNote "De artikelnaam identificeert het product of de dienst en kan worden aangevuld met een artikelomschrijving voor extra detail."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/ede53ebc-1bf9-4723-8749-2acb709eebad> a foaf:Document;
+  stc-sbb:mainTitle "eProcurement Ontology Documentation"@nl-nl;
+  dc:bibliographicCitation "Publications Office of the European Union. eProcurement Ontology Documentation. TED Developer Docs. https://docs.ted.europa.eu/EPO/latest/index.html";
+  dc:title "TED ePO documentation"@nl-nl, "ePO"@nl-nl, "eProcurement Ontology"@nl-nl,
+    "eProcurement Ontology Documentation"@nl-nl;
+  rdfs:comment "Documentatie van de eProcurement Ontology (ePO) van de Europese Unie. Beschrijft de semantische modellen, modules, concepten, versie-informatie en functionele documentatie voor publieke inkoop."@nl-nl;
+  foaf:page <https://github.com/OP-TED/ePO> .
+
+<http://purl.stelselcatalogus.nl/id/sbb/ef75a247-47b1-465a-a91e-95db7c0a8ff2> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:narrowerPartitive <http://purl.stelselcatalogus.nl/id/sbb/d266a669-15b5-437a-b464-9f3843bfab25>;
+  rdfs:comment "Het verkoperidentificatienummer identificeert de verkoper binnen een identificatiesysteem."@nl-nl;
+  rdfs:label "Verkoperidentificatienummer"@nl-nl;
+  skos:altLabel "Seller Identifier"@nl-nl, "Supplier Identifier"@nl-nl;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#Identifier>;
+  skos:definition "Identificatie van de verkoper die wordt gebruikt om de partij uniek te identificeren."@nl-nl;
+  skos:example "0088:123456789";
+  skos:hiddenLabel "cac:PartyIdentification"@nl-nl, "cbc:ID"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:ID";
+  skos:prefLabel "Verkoperidentificatienummer"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#PartyIdentification>;
+  skos:scopeNote "Dit nummer wordt gebruikt om de verkoper uniek te identificeren, bijvoorbeeld via een bedrijfsregistratie of een Peppol-identificatieschema."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/f1c3ffea-3e8a-47ae-9455-55eb7b58d048> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/4d06181d-7a99-44f1-b4a7-dd3b26392d7d>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>,
+    <http://purl.stelselcatalogus.nl/id/sbb/e19aaab0-e2ce-4e18-9051-c69a68879926>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "Codeveld in een elektronische factuur waarmee wordt aangegeven welk type factuur wordt verzonden."@nl-nl;
+  rdfs:label "Factuurtypecode"@nl-nl;
+  skos:altLabel "Invoice type code"@nl-nl, "factuurtype"@nl-nl;
+  skos:broadMatch <https://begrippen.noraonline.nl/wiki/Code>;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#invoiceType>;
+  skos:definition "Code waarmee het type factuur wordt aangeduid, zoals een reguliere factuur, creditfactuur of correctiefactuur."@nl-nl;
+  skos:exactMatch <http://data.europa.eu/a4g/ontology#invoiceTypeCode>;
+  skos:example "380";
+  skos:hiddenLabel "BT-3 Invoice type code"@nl-nl, "InvoiceTypeCode"@nl-nl, "UBL InvoiceTypeCode"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:InvoiceTypeCode";
+  skos:prefLabel "Factuurtypecode"@nl-nl;
+  skos:related <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  skos:relatedMatch <https://begrippen.noraonline.nl/wiki/Code>;
+  skos:scopeNote "In Peppol BIS Billing wordt het factuurtype vastgelegd in het UBL element cbc:InvoiceTypeCode en correspondeert dit met het EN16931 gegeven BT-3."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d> a skos:ConceptScheme;
+  stc-sbb:mainTitle "Peppol Factuur Begrippenkader"@nl-nl;
+  dc:title "Peppol BIS3 Factuur; Peppol BIS Billing 3.0 Invoice; EN16931 Peppol factuur"@nl-nl,
+    "Peppol Factuur Begrippenkader"@nl-nl;
+  rdfs:comment "Begrippenkader voor de kernbegrippen van een Peppol BIS Billing 3.0 factuur. Het kader beschrijft de betekenis van de belangrijkste informatie-elementen uit de factuurspecificatie, met nadruk op semantiek in plaats van op elke XML-node."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/fe441bb1-d01d-4b8f-ba85-3f094a3887fd> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/27f7ca2a-e7ed-47a1-a150-6d00a327ffcb>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/0b96dea7-d670-44db-95a1-b630901d1288>;
+  rdfs:comment "De fiscaal vertegenwoordiger is de partij die namens de verkoper optreedt voor belastingverplichtingen."@nl-nl;
+  rdfs:label "Fiscaal vertegenwoordiger"@nl-nl;
+  skos:altLabel "Tax Representative"@nl-nl;
+  skos:definition "Partij die namens de verkoper optreedt voor fiscale verplichtingen met betrekking tot de factuur."@nl-nl;
+  skos:example "Fiscaal Adviesbureau Nederland BV";
+  skos:hiddenLabel "BT-63"@nl-nl, "cac:TaxRepresentativeParty"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cac:TaxRepresentativeParty";
+  skos:prefLabel "Fiscaal vertegenwoordiger"@nl-nl;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.4/mod/summary/reports/UBL-Invoice-2.4.html#TaxRepresentativeParty>;
+  skos:scopeNote "Een fiscaal vertegenwoordiger kan worden aangewezen wanneer een verkoper fiscale verplichtingen heeft in een land waar hij niet gevestigd is."@nl-nl .
+
+<http://purl.stelselcatalogus.nl/id/sbb/ff31fc2a-d805-4327-a16e-c88f34852017> a skos:Concept;
+  dc:source <http://purl.stelselcatalogus.nl/id/sbb/4d06181d-7a99-44f1-b4a7-dd3b26392d7d>,
+    <http://purl.stelselcatalogus.nl/id/sbb/8e1b46b9-b2d1-494c-9574-f03e8d065ef7>, <http://purl.stelselcatalogus.nl/id/sbb/c39cd814-3971-40b3-a4ff-2eb6feb820f0>,
+    <http://purl.stelselcatalogus.nl/id/sbb/e19aaab0-e2ce-4e18-9051-c69a68879926>;
+  isothes:broaderPartitive <http://purl.stelselcatalogus.nl/id/sbb/3e4091ef-ed3b-47fc-8635-c2ff5121dc81>;
+  rdfs:comment "Datumveld in een elektronische factuur waarmee het begin van de factuurperiode wordt vastgelegd."@nl-nl;
+  rdfs:label "Begindatum factuurperiode"@nl-nl;
+  skos:altLabel "Invoice period start date"@nl-nl, "begin factuurperiode"@nl-nl;
+  skos:broadMatch <https://begrippen.noraonline.nl/wiki/Periode>;
+  skos:broader <http://purl.stelselcatalogus.nl/id/sbb/3e4091ef-ed3b-47fc-8635-c2ff5121dc81>;
+  skos:closeMatch <http://data.europa.eu/a4g/ontology#startDate>;
+  skos:definition "Datum waarop de periode begint waarop de factuur betrekking heeft."@nl-nl;
+  skos:example "2026-03-01";
+  skos:hiddenLabel "StartDate"@nl-nl, "UBL StartDate"@nl-nl, "invoice period start date"@nl-nl;
+  skos:inScheme <http://purl.stelselcatalogus.nl/id/sbb/f7429f57-497d-440e-91dc-b032ac154b5d>;
+  skos:notation "cbc:StartDate";
+  skos:prefLabel "Begindatum factuurperiode"@nl-nl;
+  skos:related <http://purl.stelselcatalogus.nl/id/sbb/617e5807-7db6-4644-9fa8-9ef6f281a7b1>;
+  skos:relatedMatch <https://docs.oasis-open.org/ubl/os-UBL-2.1/UBL-2.1.html#StartDate>;
+  skos:scopeNote "In Peppol BIS Billing wordt de begindatum van de factuurperiode vastgelegd in het UBL element cbc:StartDate binnen het element cac:InvoicePeriod."@nl-nl .
+
